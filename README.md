@@ -1,10 +1,4 @@
-I apologize that the previous formatting wasn't pasting correctly for you\! This is often due to how different text editors and platforms handle invisible characters or certain markdown elements.
 
-Here is the entire README content again, using the **most standard and simplified Markdown structure** to maximize compatibility. I've removed most of the emojis and used standard double hash marks (`##`) and single asterisks (`*`) for absolute clarity.
-
-Please try copying the text from the code block below:
-
-````markdown
 # Code Extractor From Screenshots
 
 This project extracts **code from screenshots** and outputs **clean, formatted, copy-pastable source code**.
